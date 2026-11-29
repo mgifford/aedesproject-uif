@@ -1,6 +1,6 @@
 {
   "model_type": "RandomForest",
-  "created_timestamp": "2026-11-28T14:44:21.810349",
+  "created_timestamp": "2026-11-29T14:47:37.658772",
   "performance": {
     "mae": 0.0,
     "rmse": 0.0,
