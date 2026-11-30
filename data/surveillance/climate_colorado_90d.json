@@ -1,43 +1,8 @@
 {
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "source": "NASA POWER",
   "location": "Denver, CO",
   "data": [
-    {
-      "date": "20260825",
-      "temp_c": 20.17,
-      "precip_mm": 0.46
-    },
-    {
-      "date": "20260826",
-      "temp_c": 21.54,
-      "precip_mm": 3.68
-    },
-    {
-      "date": "20260827",
-      "temp_c": 22.57,
-      "precip_mm": 0.54
-    },
-    {
-      "date": "20260828",
-      "temp_c": 23.27,
-      "precip_mm": 0.76
-    },
-    {
-      "date": "20260829",
-      "temp_c": 20.75,
-      "precip_mm": 0.52
-    },
-    {
-      "date": "20260830",
-      "temp_c": 20.61,
-      "precip_mm": 1.56
-    },
-    {
-      "date": "20260831",
-      "temp_c": 20.25,
-      "precip_mm": 1.79
-    },
     {
       "date": "20260901",
       "temp_c": 21.41,
@@ -190,87 +155,87 @@
     },
     {
       "date": "20261001",
-      "temp_c": 12.02,
-      "precip_mm": 2.29
+      "temp_c": 12.64,
+      "precip_mm": 0.71
     },
     {
       "date": "20261002",
-      "temp_c": 15.04,
+      "temp_c": 16.42,
       "precip_mm": 0.0
     },
     {
       "date": "20261003",
-      "temp_c": 15.98,
+      "temp_c": 16.63,
       "precip_mm": 0.0
     },
     {
       "date": "20261004",
-      "temp_c": 15.6,
-      "precip_mm": 0.0
+      "temp_c": 16.15,
+      "precip_mm": 0.42
     },
     {
       "date": "20261005",
-      "temp_c": 18.27,
+      "temp_c": 18.51,
       "precip_mm": 0.0
     },
     {
       "date": "20261006",
-      "temp_c": 18.49,
+      "temp_c": 18.6,
       "precip_mm": 0.01
     },
     {
       "date": "20261007",
-      "temp_c": 17.23,
-      "precip_mm": 0.46
+      "temp_c": 18.55,
+      "precip_mm": 0.01
     },
     {
       "date": "20261008",
-      "temp_c": 17.76,
-      "precip_mm": 0.08
+      "temp_c": 19.34,
+      "precip_mm": 0.06
     },
     {
       "date": "20261009",
-      "temp_c": 17.53,
+      "temp_c": 17.88,
       "precip_mm": 0.0
     },
     {
       "date": "20261010",
-      "temp_c": 16.86,
-      "precip_mm": 0.0
+      "temp_c": 17.51,
+      "precip_mm": 0.17
     },
     {
       "date": "20261011",
-      "temp_c": 17.42,
-      "precip_mm": 0.0
-    },
-    {
-      "date": "20261012",
-      "temp_c": 16.36,
-      "precip_mm": 0.0
-    },
-    {
-      "date": "20261013",
-      "temp_c": 12.61,
+      "temp_c": 18.34,
       "precip_mm": 0.01
     },
     {
+      "date": "20261012",
+      "temp_c": 16.2,
+      "precip_mm": 0.01
+    },
+    {
+      "date": "20261013",
+      "temp_c": 13.15,
+      "precip_mm": 0.7
+    },
+    {
       "date": "20261014",
-      "temp_c": 6.45,
-      "precip_mm": 9.25
+      "temp_c": 7.21,
+      "precip_mm": 11.61
     },
     {
       "date": "20261015",
-      "temp_c": 4.68,
-      "precip_mm": 0.46
+      "temp_c": 4.94,
+      "precip_mm": 1.76
     },
     {
       "date": "20261016",
-      "temp_c": 4.93,
+      "temp_c": 4.9,
       "precip_mm": 0.0
     },
     {
       "date": "20261017",
-      "temp_c": 11.61,
+      "temp_c": 12.31,
       "precip_mm": 0.0
     },
     {
@@ -280,68 +245,68 @@
     },
     {
       "date": "20261019",
-      "temp_c": 11.57,
-      "precip_mm": 0.11
+      "temp_c": 11.73,
+      "precip_mm": 0.07
     },
     {
       "date": "20261020",
-      "temp_c": 11.93,
+      "temp_c": 12.07,
       "precip_mm": 0.0
     },
     {
       "date": "20261021",
-      "temp_c": 12.85,
-      "precip_mm": 0.0
-    },
-    {
-      "date": "20261022",
-      "temp_c": 14.09,
+      "temp_c": 13.25,
       "precip_mm": 0.15
     },
     {
+      "date": "20261022",
+      "temp_c": 15.04,
+      "precip_mm": 0.57
+    },
+    {
       "date": "20261023",
-      "temp_c": 14.47,
-      "precip_mm": 0.06
+      "temp_c": 14.59,
+      "precip_mm": 0.09
     },
     {
       "date": "20261024",
-      "temp_c": 6.99,
-      "precip_mm": 1.07
+      "temp_c": 6.88,
+      "precip_mm": 1.5
     },
     {
       "date": "20261025",
-      "temp_c": 7.91,
-      "precip_mm": 1.96
+      "temp_c": 8.54,
+      "precip_mm": 1.72
     },
     {
       "date": "20261026",
-      "temp_c": 7.31,
-      "precip_mm": 7.23
+      "temp_c": 7.66,
+      "precip_mm": 5.5
     },
     {
       "date": "20261027",
-      "temp_c": 8.9,
-      "precip_mm": 0.0
+      "temp_c": 9.56,
+      "precip_mm": 0.03
     },
     {
       "date": "20261028",
-      "temp_c": 9.12,
-      "precip_mm": 0.0
+      "temp_c": 9.71,
+      "precip_mm": 0.01
     },
     {
       "date": "20261029",
-      "temp_c": 8.96,
+      "temp_c": 9.46,
       "precip_mm": 0.0
     },
     {
       "date": "20261030",
-      "temp_c": 9.98,
-      "precip_mm": 0.0
+      "temp_c": 11.33,
+      "precip_mm": 0.02
     },
     {
       "date": "20261031",
-      "temp_c": 9.33,
-      "precip_mm": 0.0
+      "temp_c": 9.88,
+      "precip_mm": 0.09
     },
     {
       "date": "20261101",
@@ -441,6 +406,36 @@
     {
       "date": "20261120",
       "temp_c": 5.21,
+      "precip_mm": 0.0
+    },
+    {
+      "date": "20261121",
+      "temp_c": -0.96,
+      "precip_mm": 2.96
+    },
+    {
+      "date": "20261122",
+      "temp_c": -1.08,
+      "precip_mm": 0.0
+    },
+    {
+      "date": "20261123",
+      "temp_c": -1.36,
+      "precip_mm": 0.02
+    },
+    {
+      "date": "20261124",
+      "temp_c": 0.81,
+      "precip_mm": 0.0
+    },
+    {
+      "date": "20261125",
+      "temp_c": 1.14,
+      "precip_mm": 0.0
+    },
+    {
+      "date": "20261126",
+      "temp_c": 4.11,
       "precip_mm": 0.0
     }
   ]
