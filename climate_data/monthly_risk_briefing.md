@@ -20,4 +20,4 @@
 - GDD calculations: Colorado base 10°C
 - Historical baseline: 1990-2010 climate normal period
 
-*Generated: 2026-11-29 14:47 UTC*
+*Generated: 2026-11-30 17:47 UTC*
