@@ -1,18 +1,8 @@
 {
-  "fetched": "2026-11-30",
+  "fetched": "2026-12-02",
   "source": "NASA POWER",
   "location": "Denver, CO",
   "data": [
-    {
-      "date": "20260901",
-      "temp_c": 21.41,
-      "precip_mm": 0.25
-    },
-    {
-      "date": "20260902",
-      "temp_c": 22.14,
-      "precip_mm": 0.38
-    },
     {
       "date": "20260903",
       "temp_c": 22.45,
@@ -437,6 +427,16 @@
       "date": "20261126",
       "temp_c": 4.11,
       "precip_mm": 0.0
+    },
+    {
+      "date": "20261127",
+      "temp_c": 6.53,
+      "precip_mm": 0.0
+    },
+    {
+      "date": "20261128",
+      "temp_c": 2.67,
+      "precip_mm": 2.29
     }
   ]
 }
